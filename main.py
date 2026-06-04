@@ -9,6 +9,8 @@
     # print(f'Hi, {name}')  # Press F9 to toggle the breakpoint.
 
 from cli import app
+import utils.transport
+import utils.session
 # Press the green button in the gutter to run the script.
 if __name__ == '__main__':
     app()
